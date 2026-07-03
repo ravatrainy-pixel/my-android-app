@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#CDE7FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Subsidy"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About:\nSubsidy is financial support provided by the government to reduce the cost of goods or services."
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Types:\n• LPG Subsidy\n• Agriculture Subsidy\n• Housing Subsidy\n• Education Subsidy"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Eligibility:\n• Based on income\n• Indian citizen\n• Linked bank account"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Benefits:\n• Reduced cost\n• Direct bank transfer (DBT)\n• Financial support"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Requirements:\n• Aadhaar linked bank account\n• Valid documents\n• Application form"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Procedure:\n1. Apply online/offline\n2. Submit documents\n3. Verification\n4. Amount credited"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnSubsidy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Check Subsidy Details"
+            android:backgroundTint="#1E3A8A"/>
+
+    </LinearLayout>
+
+</ScrollView>

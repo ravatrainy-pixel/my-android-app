@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#CDE7FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- TITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SSC (10th Board Exam)"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginBottom="16dp" />
+
+        <!-- ABOUT -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About:\nSSC is the 10th board exam conducted by CBSE and State Boards. It is important for choosing future streams."
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:textSize="15sp" />
+
+        <!-- ELIGIBILITY -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Eligibility:\n• Must pass 9th standard\n• Registered through school"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:textSize="15sp" />
+
+        <!-- SUBJECTS -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Subjects:\n• Maths\n• Science\n• English\n• Social Science\n• Language"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:textSize="15sp" />
+
+        <!-- PROCEDURE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Procedure:\n1. Register via school\n2. Get hall ticket\n3. Appear in exam\n4. Check result online"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:textSize="15sp" />
+
+        <!-- RESULT -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Result:\nDeclared on official board websites."
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="15dp"
+            android:textSize="15sp" />
+
+        <!-- BUTTON -->
+        <Button
+            android:id="@+id/btnSSCApply"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Visit Official Website"
+            android:backgroundTint="#1E3A8A"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+</ScrollView>

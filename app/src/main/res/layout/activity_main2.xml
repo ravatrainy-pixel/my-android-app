@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#CDE7FF">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Examination "
+        android:textSize="35sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- SSC / HSC -->
+    <Button
+        android:id="@+id/ssc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SSC"
+        android:layout_marginBottom="10dp"
+        android:backgroundTint="#1E3A8A"/>
+
+    <!-- Railway -->
+    <Button
+        android:id="@+id/railway"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Railway"
+        android:layout_marginBottom="10dp"
+        android:backgroundTint="#1E3A8A"/>
+
+    <!-- UPSC / GPSC -->
+    <Button
+        android:id="@+id/upsc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="UPSC "
+        android:backgroundTint="#1E3A8A"/>
+
+</LinearLayout>

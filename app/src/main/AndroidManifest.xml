@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.citizenguide">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="CitizenGuide"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CitizenGuide">
+
+        <!-- 🔐 LOGIN ACTIVITY (FIRST SCREEN) -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- 📝 REGISTER ACTIVITY -->
+        <activity android:name=".RegisterActivity" /> <!-- 🏠 MAIN HOME PAGE -->
+        <activity android:name=".MainActivity" /> <!-- 📂 CATEGORY PAGE -->
+        <activity android:name=".MainActivity2" />
+        <activity android:name=".GovServicesActivity" />
+        <activity android:name=".BankingActivity" />
+        <activity android:name=".SchemesActivity" /> <!-- 📘 EXAMINATION ACTIVITIES -->
+        <activity android:name=".SSCActivity" />
+        <activity android:name=".RailwayActivity" />
+        <activity android:name=".UPSCActivity" /> <!-- 💳 BANKING ACTIVITIES -->
+        <activity android:name=".AccountActivity" />
+        <activity android:name=".KYCActivity" />
+        <activity android:name=".ATMActivity" /> <!-- 🏛 GOVERNMENT SERVICES -->
+        <activity android:name=".AadharActivity" />
+        <activity android:name=".PanActivity" />
+        <activity android:name=".PassportActivity" /> <!-- 🌸 SCHEMES & WELFARE -->
+        <activity android:name=".PMActivity" />
+        <activity android:name=".ScholarshipActivity" />
+        <activity android:name=".SubsidyActivity" />
+    </application>
+
+</manifest>
